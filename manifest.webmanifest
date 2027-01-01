@@ -1,0 +1,23 @@
+{
+ "name": "Partition volante",
+ "short_name": "Partition volante",
+ "lang": "fr",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#FFB93A",
+ "theme_color": "#FFB93A",
+ "icons": [
+  {
+   "src": "icone-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "icone-plein-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
